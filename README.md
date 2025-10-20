@@ -26,4 +26,16 @@ Write a program that:
 ---
 
 ## 🧪 Sample Output
-
+Enter your age:
+22
+Do you have a driver's license?
+(If you have, enter "yes")
+yes
+Welcome with us!
+---
+Enter your age:
+18
+Do you have a driver's license?
+(If you have, enter "yes")
+no
+We are sorry.
